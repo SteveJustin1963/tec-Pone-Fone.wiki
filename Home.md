@@ -1,19 +1,4 @@
-## iterate
-- Disassemble an old rotary telephone and study the mechanical components that make it work.
-- Research the history of telephone technology and the different types of exchanges used over time.
-- Read about the different signaling techniques used in telephone networks, such as pulse dialing and DTMF (Dual-Tone Multi-Frequency) dialing.
-- Build a simple circuit that generates DTMF tones and experiment with using it to control a telephone exchange simulator or other devices.
-- Learn about the protocols used in modern telephone networks, such as SS7 and ISDN, and experiment with sending and receiving messages using these protocols.
-- Look into the future of telephone technology, such as VoIP (Voice over Internet Protocol) and 5G networks, and explore the possibilities they offer.
-- Experiment with building a simple telephone amplifier circuit to increase the volume of calls.
-- Learn about the different types of telephone switches and exchanges, such as mechanical, electronic, and software-based switches, and study their inner workings.
-- Research the history of telephone operators and the role they played in connecting calls before the invention of automated switching systems.
-- Learn about the different types of telephone cables and wiring and experiment with building simple telephone circuits using these materials.
-- Study the different types of telephone jacks and connectors and experiment with building simple adapters to connect different types of phones to a telephone line.
-- Learn about the different telephone signaling tones and experiment with generating them using simple electronic circuits.
-- Research the history of telephone encryption and experiment with implementing simple encryption techniques to secure telephone conversations.
-- Study the different types of telephone fraud and learn about ways to protect yourself and others from these types of scams.
-- Experiment with building a simple telephone answering machine circuit and program it to play pre-recorded messages or take messages.
+
 ![image](https://user-images.githubusercontent.com/58069246/168202805-ae024a3f-457b-42f4-8221-580daef8b7c5.png)
 ![image](https://user-images.githubusercontent.com/58069246/168202943-2c0c08b0-3081-4cdb-be76-b571e02e5765.png)
 
@@ -64,7 +49,22 @@ In my time a discerning feature of old phones is the rotary dial, prior to that 
 
 
 
-
+## iterate
+- Disassemble an old rotary telephone and study the mechanical components that make it work.
+- Research the history of telephone technology and the different types of exchanges used over time.
+- Read about the different signaling techniques used in telephone networks, such as pulse dialing and DTMF (Dual-Tone Multi-Frequency) dialing.
+- Build a simple circuit that generates DTMF tones and experiment with using it to control a telephone exchange simulator or other devices.
+- Learn about the protocols used in modern telephone networks, such as SS7 and ISDN, and experiment with sending and receiving messages using these protocols.
+- Look into the future of telephone technology, such as VoIP (Voice over Internet Protocol) and 5G networks, and explore the possibilities they offer.
+- Experiment with building a simple telephone amplifier circuit to increase the volume of calls.
+- Learn about the different types of telephone switches and exchanges, such as mechanical, electronic, and software-based switches, and study their inner workings.
+- Research the history of telephone operators and the role they played in connecting calls before the invention of automated switching systems.
+- Learn about the different types of telephone cables and wiring and experiment with building simple telephone circuits using these materials.
+- Study the different types of telephone jacks and connectors and experiment with building simple adapters to connect different types of phones to a telephone line.
+- Learn about the different telephone signaling tones and experiment with generating them using simple electronic circuits.
+- Research the history of telephone encryption and experiment with implementing simple encryption techniques to secure telephone conversations.
+- Study the different types of telephone fraud and learn about ways to protect yourself and others from these types of scams.
+- Experiment with building a simple telephone answering machine circuit and program it to play pre-recorded messages or take messages.
 
 
 
