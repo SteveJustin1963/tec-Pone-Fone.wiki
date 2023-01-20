@@ -47,6 +47,16 @@ In my time a discerning feature of old phones is the rotary dial, prior to that 
 ![image](https://user-images.githubusercontent.com/58069246/168207090-2cc5b571-edc0-457e-805f-7c07c308be26.png)
 ![image](https://user-images.githubusercontent.com/58069246/168207260-25f02292-9472-46e5-8f51-e8e60dbd4367.png)
 
+## how did the old 1905 era phone differ between australian and the usa ?
+The old telephone technology in Australia and the United States in the 1905 era was similar in many ways, but there were also some key differences.
+
+One major difference was the type of telephone switch used in the two countries. In the United States, the most common type of switch in use at the time was the Strowger switch, which was a mechanical switch that used a series of electromagnets to route calls. In contrast, the most common type of switch in use in Australia at the time was the Crossbar switch, which used a matrix of horizontal and vertical bars to route calls.
+
+Another difference was the way telephone numbers were organized. In the United States, telephone numbers were organized into a central office code, an exchange code, and a subscriber number. In contrast, in Australia, telephone numbers were organized into a state code, an exchange code, and a subscriber number.
+
+Additionally, the availability and accessibility of telephone service was also different between the two countries. In the United States, telephone service was more widely available and accessible to the general population than it was in Australia. This is because the US had a larger population and a more developed infrastructure at the time.
+
+Finally, there were also differences in the way the phones themselves were designed and built. In the US, for example, it was common for the phones to be made of hardwood and feature a rotary dial, while in Australia, the phones were made of metal and had a different kind of dial.
 
 
 ## iterate
