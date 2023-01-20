@@ -75,7 +75,8 @@ Finally, there were also differences in the way the phones themselves were desig
 - https://hackaday.com/category/phone-hacks/
 - https://en.wikipedia.org/wiki/Rotary_dial
 - https://hackaday.io/project/180767-telephone-exchange-from-scratch
-
+- https://www.britishtelephones.com/aus/1.htm
+- https://oldaustraliantelephones.weebly.com/basic-testingrepair-of-vintage-analogue-lbcbdial-phones.html
 
 
 ![image](https://user-images.githubusercontent.com/58069246/168206616-908d8664-b4d0-42b0-8396-7389c790187a.png)
